@@ -1,0 +1,40 @@
+{
+  "me": "p01",
+  "plans": [
+    {"patient": {"id": "p01", "name": "Youssef", "phone": "0600000001"}, "treatment": "knee", "therapist": "yassine", "total": 10, "doctor": "Dr Amine", "days": [1, 4], "time": "18:15", "startWeek": -2, "absent": []},
+    {"patient": {"id": "p02", "name": "Khadija", "phone": "0600000002"}, "treatment": "back", "therapist": "salma", "total": 12, "doctor": "Dr Laila", "days": [2, 5], "time": "09:15", "startWeek": -4, "absent": [3]},
+    {"patient": {"id": "p03", "name": "Omar", "phone": "0600000003"}, "treatment": "shoulder", "therapist": "salma", "total": 15, "doctor": "Dr Amine", "days": [1, 3, 5], "time": "10:00", "startWeek": -3, "absent": []},
+    {"patient": {"id": "p04", "name": "Imane", "phone": "0600000004"}, "treatment": "surgery", "therapist": "hajar", "total": 20, "doctor": "Dr Mounir", "days": [1, 3, 4], "time": "08:30", "startWeek": -5, "absent": [6]},
+    {"patient": {"id": "p05", "name": "Rachid", "phone": "0600000005"}, "treatment": "neck", "therapist": "salma", "total": 10, "doctor": "Dr Laila", "days": [1, 4], "time": "17:30", "startWeek": -1, "absent": []},
+    {"patient": {"id": "p06", "name": "Sara", "phone": "0600000006"}, "treatment": "sport", "therapist": "yassine", "total": 8, "doctor": "Dr Sofia", "days": [2, 6], "time": "10:45", "startWeek": -2, "absent": []},
+    {"patient": {"id": "p07", "name": "Mehdi", "phone": "0600000007"}, "treatment": "sport", "therapist": "yassine", "total": 10, "doctor": "Dr Sofia", "days": [1, 3], "time": "17:30", "startWeek": 0, "absent": []},
+    {"patient": {"id": "p08", "name": "Naima", "phone": "0600000008"}, "treatment": "knee", "therapist": "hajar", "total": 15, "doctor": "Dr Mounir", "days": [1, 3, 6], "time": "10:45", "startWeek": -3, "absent": [2, 7]},
+    {"patient": {"id": "p09", "name": "Karim", "phone": "0600000009"}, "treatment": "back", "therapist": "salma", "total": 10, "doctor": "Dr Amine", "days": [2, 4], "time": "18:15", "startWeek": -1, "absent": []},
+    {"patient": {"id": "p10", "name": "Fatima Zahra", "phone": "0600000010"}, "treatment": "shoulder", "therapist": "yassine", "total": 10, "doctor": "Dr Laila", "days": [3, 5], "time": "09:15", "startWeek": 0, "absent": []},
+    {"patient": {"id": "p11", "name": "Hamza", "phone": "0600000011"}, "treatment": "surgery", "therapist": "hajar", "total": 20, "doctor": "Dr Mounir", "days": [1, 3, 4], "time": "15:15", "startWeek": -2, "absent": []},
+    {"patient": {"id": "p12", "name": "Leila", "phone": "0600000012"}, "treatment": "neck", "therapist": "salma", "total": 6, "doctor": "Dr Amine", "days": [3], "time": "16:00", "startWeek": -2, "absent": []},
+    {"patient": {"id": "p13", "name": "Anas", "phone": "0600000013"}, "treatment": "knee", "therapist": "yassine", "total": 12, "doctor": "Dr Sofia", "days": [2, 4], "time": "14:30", "startWeek": -1, "absent": []},
+    {"patient": {"id": "p14", "name": "Zineb", "phone": "0600000014"}, "treatment": "back", "therapist": "hajar", "total": 10, "doctor": "Dr Laila", "days": [1, 4], "time": "11:30", "startWeek": 0, "absent": []},
+    {"patient": {"id": "p15", "name": "Amina", "phone": "0600000015"}, "treatment": "back", "therapist": "salma", "total": 10, "doctor": "Dr Amine", "days": [1, 4], "time": "14:30", "startWeek": -2, "absent": []},
+    {"patient": {"id": "p16", "name": "Tarik", "phone": "0600000016"}, "treatment": "neck", "therapist": "salma", "total": 8, "doctor": "Dr Laila", "days": [1, 3], "time": "11:30", "startWeek": -1, "absent": []},
+    {"patient": {"id": "p17", "name": "Houda", "phone": "0600000017"}, "treatment": "shoulder", "therapist": "salma", "total": 12, "doctor": "Dr Amine", "days": [2, 4], "time": "10:45", "startWeek": -3, "absent": [2]},
+    {"patient": {"id": "p18", "name": "Said", "phone": "0600000018"}, "treatment": "back", "therapist": "salma", "total": 15, "doctor": "Dr Laila", "days": [1, 3, 5], "time": "15:15", "startWeek": -2, "absent": []},
+    {"patient": {"id": "p19", "name": "Meryem", "phone": "0600000019"}, "treatment": "back", "therapist": "salma", "total": 10, "doctor": "Dr Amine", "days": [2, 5], "time": "16:45", "startWeek": 0, "absent": []},
+    {"patient": {"id": "p20", "name": "Ilyas", "phone": "0600000020"}, "treatment": "sport", "therapist": "yassine", "total": 12, "doctor": "Dr Sofia", "days": [1, 3, 5], "time": "08:30", "startWeek": -2, "absent": []},
+    {"patient": {"id": "p21", "name": "Nadia", "phone": "0600000021"}, "treatment": "knee", "therapist": "yassine", "total": 10, "doctor": "Dr Mounir", "days": [1, 4], "time": "16:00", "startWeek": -1, "absent": []},
+    {"patient": {"id": "p22", "name": "Adil", "phone": "0600000022"}, "treatment": "shoulder", "therapist": "yassine", "total": 12, "doctor": "Dr Laila", "days": [2, 5], "time": "17:30", "startWeek": -3, "absent": [4]},
+    {"patient": {"id": "p23", "name": "Soukaina", "phone": "0600000023"}, "treatment": "knee", "therapist": "yassine", "total": 10, "doctor": "Dr Sofia", "days": [3, 5], "time": "14:30", "startWeek": 0, "absent": []},
+    {"patient": {"id": "p24", "name": "Reda", "phone": "0600000024"}, "treatment": "sport", "therapist": "yassine", "total": 8, "doctor": "Dr Sofia", "days": [2, 4], "time": "11:30", "startWeek": -1, "absent": []},
+    {"patient": {"id": "p25", "name": "Hassan", "phone": "0600000025"}, "treatment": "surgery", "therapist": "hajar", "total": 20, "doctor": "Dr Mounir", "days": [1, 3, 4], "time": "09:15", "startWeek": -4, "absent": [5]},
+    {"patient": {"id": "p26", "name": "Samira", "phone": "0600000026"}, "treatment": "knee", "therapist": "hajar", "total": 10, "doctor": "Dr Mounir", "days": [3, 6], "time": "10:00", "startWeek": -2, "absent": []},
+    {"patient": {"id": "p27", "name": "Driss", "phone": "0600000027"}, "treatment": "back", "therapist": "hajar", "total": 10, "doctor": "Dr Amine", "days": [1, 4], "time": "17:30", "startWeek": -1, "absent": []},
+    {"patient": {"id": "p28", "name": "Ghita", "phone": "0600000028"}, "treatment": "surgery", "therapist": "hajar", "total": 18, "doctor": "Dr Mounir", "days": [1, 3, 4], "time": "16:45", "startWeek": -3, "absent": []},
+    {"patient": {"id": "p29", "name": "Latifa", "phone": "0600000029"}, "treatment": "neck", "therapist": "salma", "total": 10, "doctor": "Dr Laila", "days": [1, 4], "time": "08:30", "startWeek": -1, "absent": []}
+  ],
+  "waiting": [
+    {"id": "w1", "name": "Nabil", "phone": "0600000041", "treatment": "back", "part": "morning", "daysAgo": 4},
+    {"id": "w2", "name": "Wafae", "phone": "0600000042", "treatment": "knee", "part": "afternoon", "daysAgo": 3},
+    {"id": "w3", "name": "Younes", "phone": "0600000043", "treatment": "sport", "part": "any", "daysAgo": 1},
+    {"id": "w4", "name": "Rajae", "phone": "0600000044", "treatment": "shoulder", "part": "morning", "daysAgo": 1}
+  ]
+}

@@ -1,0 +1,125 @@
+@import "tailwindcss";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+@import "@fontsource/ibm-plex-sans-arabic/400.css";
+@import "@fontsource/ibm-plex-sans-arabic/500.css";
+@import "@fontsource/ibm-plex-sans-arabic/600.css";
+
+/* Light only, and never pure white on pure black: people look at this all day. */
+@theme {
+  --font-sans: "Geist Variable", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", "IBM Plex Sans Arabic", ui-monospace, monospace;
+  --color-page: #fafaf9;
+  --color-ice: #d6e8f5;
+  --color-card: #fefefd;
+  --color-soft: #f2f2f0;
+  --color-line: rgb(26 26 26 / .1);
+  --color-edge: #8c8b87;
+  --color-ink: #1a1a1a;
+  --color-muted: #5c5c5c;
+  --color-blue: #0060c7;
+  --color-green: #176c36;
+  --color-amber: #8a5000;
+  --color-red: #c1272b;
+  /* Buttons and selected choices. */
+  --color-brand: #21424f;
+  --color-brand-pale: #dcecf7;
+  --fill-pale: linear-gradient(165deg, #fbfdfe, #d9eaf6);
+  --fill-pale-hover: linear-gradient(165deg, #eef6fb, #c4def0);
+  --edge: inset 0 0 0 1px rgb(33 66 79 / .18);
+}
+:root { color-scheme: only light; }
+html { scroll-padding-top: 5.5rem; }
+html { background: var(--color-page); }
+/* 70% light, 30% ice blue. Its own layer, because iPhones don't support fixed backgrounds. */
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(165deg, var(--color-page) 40%, var(--color-ice)); }
+body { margin: 0; color: var(--color-ink); font-family: var(--font-sans); font-size: 1rem; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+button, summary, label:has(input) { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--color-blue); outline-offset: 2px; }
+
+@layer components {
+  .title { font-weight: 600; letter-spacing: -.045em; line-height: 1.05; text-wrap: balance; }
+  :lang(ar) .title { letter-spacing: 0; line-height: 1.35; }
+  .button { display: inline-flex; align-items: center; justify-content: center; gap: .375rem; min-height: 2.75rem; padding-inline: 1.125rem; border-radius: 5px; background: var(--color-brand); color: #fefefd; font-size: .9375rem; font-weight: 500; letter-spacing: -.005em; white-space: nowrap; transition: transform .15s; }
+  .button:hover { background: #16303a; }
+  .button:active { transform: scale(.97); }
+  .button svg { transition: translate .2s; }
+  .button:hover svg { translate: 2px 0; }
+  .button:hover svg.rotate-180, :dir(rtl) .button:hover svg { translate: -2px 0; }
+  :dir(rtl) .button:hover svg.rotate-180 { translate: 2px 0; }
+  .button-line { background: var(--fill-pale); box-shadow: var(--edge); color: var(--color-brand); }
+  .button-line:hover { background: var(--fill-pale-hover); }
+  .button-line[aria-pressed="true"] { background: var(--color-brand); box-shadow: none; color: #fefefd; }
+  .button-danger { background: var(--color-red); }
+  .button-danger:hover { background: #a01e22; }
+  /* Small action inside a row. */
+  .button-quiet { min-height: 2.75rem; padding-inline: .75rem; background: transparent; color: var(--color-brand); }
+  .button-quiet:hover { background: var(--color-brand-pale); }
+  .button:disabled { background: #ecebe8; color: #6b6a67; box-shadow: none; transform: none; cursor: not-allowed; }
+  .button-icon { width: 2.75rem; padding: 0; flex: none; }
+  @media (pointer: fine) {
+    .button { min-height: 2.5rem; }
+    .button-quiet { min-height: 2.125rem; }
+    .button-icon { width: 2.5rem; }
+  }
+  .card { border: 1px solid var(--color-line); border-radius: .75rem; background: var(--color-card); }
+  /* White that fades, so the ice blue behind shows through. */
+  .panel { background: linear-gradient(165deg, var(--color-card) 30%, rgb(254 254 253 / .25)); }
+  .input { width: 100%; height: 2.875rem; padding-inline: .875rem; border-radius: .5rem; background: var(--color-card); box-shadow: inset 0 0 0 1px var(--color-edge); }
+  .input[aria-invalid="true"] { box-shadow: inset 0 0 0 2px var(--color-red); }
+  :dir(rtl) .input[dir="ltr"] { text-align: right; }
+  /* Radio or checkbox shown as a tile. */
+  .tile { position: relative; border-radius: 5px; background: rgb(26 26 26 / .05); transition: background-color .15s, box-shadow .15s; }
+  .tile:hover { background: rgb(26 26 26 / .09); }
+  .tile:has(:checked) { background: var(--color-brand); color: #fefefd; }
+  /* Choices with a drawing or a sentence stay light when selected. */
+  .tile-rich:has(:checked) { background: var(--fill-pale); box-shadow: inset 0 0 0 2px var(--color-brand); color: inherit; }
+  .tile:has(:disabled) { background: transparent; box-shadow: inset 0 0 0 1px var(--color-line); color: #6b6a67; cursor: not-allowed; }
+  .tile:has(:focus-visible) { outline: 2px solid var(--color-blue); outline-offset: 2px; }
+  .tile input { position: absolute; inset: 0; opacity: 0; cursor: inherit; }
+  /* The grid the whole page hangs on, with a small cross where lines meet. */
+  .frame { position: relative; max-width: 72rem; margin-inline: auto; border-inline: 1px solid var(--color-line); }
+  .row { position: relative; border-top: 1px solid var(--color-line); }
+  .row::before, .row::after { content: ""; position: absolute; z-index: 1; top: -11px; width: 21px; height: 21px; background: linear-gradient(#a3a29e, #a3a29e) center / 21px 1px no-repeat, linear-gradient(#a3a29e, #a3a29e) center / 1px 21px no-repeat; }
+  .row::before { inset-inline-start: -11px; }
+  .row::after { inset-inline-end: -11px; }
+  .plain::before { content: none; }
+  /* Cells with thin lines between them that let the page show through. */
+  .cells { display: grid; gap: 1px; overflow: clip; }
+  .cells > * { box-shadow: 1px 0 var(--color-line), 0 1px var(--color-line); }
+}
+@media (max-width: 74rem) { .frame { margin-inline: 1rem; } }
+
+.slider { appearance: none; width: 100%; height: 2.75rem; background: transparent; cursor: grab; }
+.slider::-webkit-slider-runnable-track { height: 2px; background: #c9c8c4; }
+.slider::-moz-range-track { height: 2px; background: #c9c8c4; }
+.slider::-webkit-slider-thumb { appearance: none; width: 1.5rem; height: 1.5rem; margin-top: -11px; border-radius: 50%; background: var(--color-card); border: 7px solid var(--color-ink); }
+.slider::-moz-range-thumb { width: .75rem; height: .75rem; border-radius: 50%; background: var(--color-card); border: 7px solid var(--color-ink); }
+
+dialog { margin: auto; padding: 0; border: 0; color: inherit; }
+dialog::backdrop { background: rgb(26 26 26 / .35); }
+@media (max-width: 40rem) { dialog { width: 100%; max-width: none; margin: auto 0 0; border-end-start-radius: 0 !important; border-end-end-radius: 0 !important; } }
+
+.disclosure summary { list-style: none; }
+.disclosure summary::-webkit-details-marker { display: none; }
+.disclosure summary::after { content: "+"; flex: none; font: 400 1.375rem/1 var(--font-mono); }
+.disclosure[open] summary::after { content: "–"; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* Time that can't be booked. */
+.hatch { background: repeating-linear-gradient(135deg, #efeeeb 0 1px, transparent 1px 7px) #f7f6f4; }
+.toast { animation: toast .25s cubic-bezier(.2, .8, .2, 1); }
+@keyframes toast { from { opacity: 0; transform: translateY(.75rem); } }
+
+/* Printing a receipt prints only the receipt. */
+.print-only { display: none; }
+@page receipt { size: A5; margin: 14mm; }
+@media print {
+  body::before { content: none; }
+  body:has(> .print-only) { background: none; }
+  body:has(> .print-only) > :not(.print-only) { display: none !important; }
+  .print-only { display: block; page: receipt; }
+}
+
+/* Quieter text inside a selected button or tile takes its color. */
+.button-line[aria-pressed="true"] .text-muted, .button-line .text-muted, .tile:not(.tile-rich):has(:checked) :is(.text-muted, .text-green, .text-amber) { color: inherit; }
